@@ -30,9 +30,23 @@ The optional UDP collector (see below) is only in this repository.
 
 ### From System Monitor
 
-1. Click **Edit Page**, open any chart's settings and go to **Display Style → Get New Display Styles…**.
-   Install **Traffic map**.
-2. From the ☰ menu, pick **Get New Pages…** and install **Network traffic map**.
+System Monitor has two download buttons: one for display styles (the map) and one for pages. You
+need both, display style first.
+
+**1. The display style**
+
+1. Click **Edit Page** in the top right corner.
+2. Click any chart on the page. A **Configure** panel opens on the right.
+3. In that panel, click **⋮** and pick **Get New Display Styles…**.
+4. Search for **Traffic map** and click **Install**.
+5. Close the window, then click **Discard Changes** to leave edit mode. Your page stays as it was.
+
+**2. The page**
+
+1. Open the **☰** menu in the top left corner and pick **Get New Pages…**.
+2. Search for **Network traffic map** and click **Install**.
+
+A **Network** page shows up in the sidebar.
 
 ### From downloaded files
 
