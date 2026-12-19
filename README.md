@@ -17,14 +17,6 @@ A world map for KDE System Monitor that shows where your network traffic is goin
 
 ## Install
 
-### From System Monitor
-
-1. Click **Edit Page**, open any chart's settings and go to **Display Style → Get New Display Styles…**.
-   Install **Traffic map**.
-2. From the ☰ menu, pick **Get New Pages…** and install **Network traffic map**.
-
-### Manually
-
 Close System Monitor first, then:
 
 ```sh
@@ -32,6 +24,8 @@ git clone https://github.com/ItzSkyeYT/trafficmap
 cd trafficmap
 ./install.sh
 ```
+
+Open System Monitor again and you'll find a new **Network** page in the sidebar.
 
 You can also use the map on its own: add a chart to any page (or a System Monitor widget to your
 panel) and pick **Traffic map** as its display style.
