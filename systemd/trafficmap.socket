@@ -1,0 +1,9 @@
+[Unit]
+Description=Traffic map for System Monitor's Network page (starts the collector on demand)
+
+[Socket]
+ListenStream=127.0.0.1:7356
+Accept=no
+
+[Install]
+WantedBy=sockets.target

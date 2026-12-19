@@ -1,0 +1,26 @@
+[Unit]
+Description=Traffic map collector: send/receive per country, while the Network page is open
+Requires=trafficmap.socket
+After=trafficmap.socket
+
+[Service]
+Type=simple
+# Byte counting per connection; the firewall's connection tracker already exists, this only adds counters.
+ExecStartPre=+/usr/bin/sysctl -q -w net.netfilter.nf_conntrack_acct=1
+ExecStart=/usr/bin/python3 -I /usr/local/lib/trafficmap/trafficmapd.py
+# It exits by itself after 30 s without a request; systemd keeps the socket and starts it again.
+Restart=no
+# Reads /proc/net/nf_conntrack (root only) and runs geoiplookup; nothing else.
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryMax=200M

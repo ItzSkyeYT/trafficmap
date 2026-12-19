@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "KSysguard/SensorFace",
+    "KPlugin": {
+        "Authors": [{ "Name": "Mel Boro" }],
+        "Description": "Where your traffic goes: a world map with receive and send arcs per country, the busiest countries, and an optional whole-network dashboard with resizable panes. No root needed.",
+        "Icon": "globe",
+        "Id": "dev.melb.trafficmap",
+        "License": "MIT",
+        "Name": "Traffic map",
+        "Version": "1.0.0",
+        "Website": "https://github.com/ItzSkyeYT/trafficmap"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
