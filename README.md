@@ -1,7 +1,7 @@
 # Traffic map
 
 ![Plasma 6](https://img.shields.io/badge/Plasma-6-1d99f3?logo=kde&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)
 
 A world map for KDE System Monitor that shows where your network traffic is going, live.
 
@@ -21,7 +21,7 @@ There are two pieces. You need the first one; the second adds the ready-made Net
 
 | | What it is | KDE Store | GitHub |
 |---|---|---|---|
-| **Traffic map** | The display style: the map itself, and the dashboard | [store.kde.org/p/2384803](https://store.kde.org/p/2384803/) | [trafficmap-1.0.0.tar.gz](https://github.com/ItzSkyeYT/trafficmap/releases/latest) |
+| **Traffic map** | The display style: the map itself, and the dashboard | [store.kde.org/p/2384803](https://store.kde.org/p/2384803/) | [trafficmap-1.0.1.tar.gz](https://github.com/ItzSkyeYT/trafficmap/releases/latest) |
 | **Network traffic map** | The Network page that uses it | [store.kde.org/p/2384804](https://store.kde.org/p/2384804/) | [Network.page](https://github.com/ItzSkyeYT/trafficmap/releases/latest) |
 
 The optional UDP collector (see below) is only in this repository.
@@ -53,7 +53,7 @@ A **Network** page shows up in the sidebar.
 If you grabbed the files from the store website or the GitHub release:
 
 ```sh
-kpackagetool6 --type KSysguard/SensorFace --install trafficmap-1.0.0.tar.gz
+kpackagetool6 --type KSysguard/SensorFace --install trafficmap-1.0.1.tar.gz
 ```
 
 Then add the page from System Monitor's ☰ menu with **Import Page…** and pick the `.page` file.
@@ -124,4 +124,5 @@ with `tools/build_world.py`, and `Geo.js` from DB-IP's
 
 ## License
 
-MIT
+[GPL-3.0-or-later](LICENSE). The bundled map outline is public domain (Natural Earth) and the country
+table is CC BY 4.0 (DB-IP).
