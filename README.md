@@ -15,6 +15,17 @@ A world map for KDE System Monitor that shows where your network traffic is goin
 - Works without root and doesn't run anything in the background
 - Country lookup is offline, so your connections stay on your machine
 
+## Where to get it
+
+There are two pieces. You need the first one; the second adds the ready-made Network page.
+
+| | What it is | KDE Store | GitHub |
+|---|---|---|---|
+| **Traffic map** | The display style: the map itself, and the dashboard | [store.kde.org/p/2384803](https://store.kde.org/p/2384803/) | [trafficmap-1.0.0.tar.gz](https://github.com/ItzSkyeYT/trafficmap/releases/latest) |
+| **Network traffic map** | The Network page that uses it | [store.kde.org/p/2384804](https://store.kde.org/p/2384804/) | [Network.page](https://github.com/ItzSkyeYT/trafficmap/releases/latest) |
+
+The optional UDP collector (see below) is only in this repository.
+
 ## Install
 
 ### From System Monitor
@@ -23,8 +34,15 @@ A world map for KDE System Monitor that shows where your network traffic is goin
    Install **Traffic map**.
 2. From the ☰ menu, pick **Get New Pages…** and install **Network traffic map**.
 
-Both are on the KDE Store: [Traffic map](https://store.kde.org/p/2384803/) and
-[Network traffic map](https://store.kde.org/p/2384804/).
+### From downloaded files
+
+If you grabbed the files from the store website or the GitHub release:
+
+```sh
+kpackagetool6 --type KSysguard/SensorFace --install trafficmap-1.0.0.tar.gz
+```
+
+Then add the page from System Monitor's ☰ menu with **Import Page…** and pick the `.page` file.
 
 ### From this repository
 
@@ -64,6 +82,9 @@ for data and stops 30 seconds after you close the page. The map picks it up on i
 - Local network, VPN and Docker traffic is counted separately and isn't drawn.
 
 ## Uninstall
+
+If you installed from System Monitor, open the same **Get New…** windows and click **Uninstall**.
+If you used the repository:
 
 ```sh
 ./install.sh --uninstall
